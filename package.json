@@ -28,5 +28,8 @@
   "bugs": {
     "url": "https://github.com/ptarmiganlabs/qs-jwt-docs/issues"
   },
-  "homepage": "https://qs-jwt.ptarmiganlabs.com/"
+  "homepage": "https://qs-jwt.ptarmiganlabs.com/",
+  "overrides": {
+    "vite": "^6.4.6"
+  }
 }
